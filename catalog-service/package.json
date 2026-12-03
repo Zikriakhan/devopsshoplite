@@ -1,0 +1,13 @@
+{
+  "name": "catalog-service",
+  "version": "1.0.0",
+  "description": "ShopLite catalog service: owns the products table",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
