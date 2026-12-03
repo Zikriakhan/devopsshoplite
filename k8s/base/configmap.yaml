@@ -1,0 +1,16 @@
+# Non-secret settings. Same keys as .env.example, so the services run
+# unchanged: the Service names below match the Docker container names.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: shoplite-config
+  labels:
+    app.kubernetes.io/part-of: shoplite
+data:
+  POSTGRES_DB: shopdb
+  DB_HOST: postgres
+  DB_PORT: "5432"
+  DB_NAME: shopdb
+  CATALOG_URL: http://catalog:3000
+  INVENTORY_URL: http://inventory:8081
+  SERVER_NAME: shoplite.test
